@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.wav
+*.mp4
+# Local renders and note lists of copyrighted songs: not for publishing.
+songs/
+animation.html
+.DS_Store
